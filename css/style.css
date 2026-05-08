@@ -204,22 +204,45 @@
     height: 150px;
 }
 
-/* Force Mobile View on Desktop */
-@media (min-width: 992px) {
-    body {
-        max-width: 480px;
-        margin: 0 auto;
-        box-shadow: 0 0 20px rgba(0,0,0,0.1);
-        background-color: #fff;
-        min-height: 100vh;
-    }
-    html {
-        background-color: #f0f2f5;
-    }
-    
-    /* Adjust fixed elements to stay within the container if needed */
-    .back-to-top {
-        right: calc(50% - 220px); /* 480px / 2 = 240px, minus some padding */
-    }
+/* Glassmorphism Styles (Persistent) */
+.glass-effect {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
 }
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.25) !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 20px !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.35) !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Specific Hero Glass Style */
+.hero-glass {
+    background: rgba(255, 255, 255, 0.2) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 25px !important;
+    border: 1px solid rgba(255, 255, 255, 0.4) !important;
+    padding: 40px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+}
+
+.text-orange {
+    color: #FF9800 !important;
+}
+
 
